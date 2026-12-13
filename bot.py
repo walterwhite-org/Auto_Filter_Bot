@@ -131,8 +131,7 @@ if __name__ == '__main__':
     while True:
         try:
             loop.run_until_complete(dreamxbotz_start())
-            break
-//ok  
+            break 
         except FloodWait as e:
             print(f"FloodWait! Sleeping for {e.value} seconds.")
             time.sleep(e.value) 
